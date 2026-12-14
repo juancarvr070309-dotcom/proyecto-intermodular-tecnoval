@@ -55,6 +55,10 @@ Las aportaciones deben describirse según el trabajo real y los commits de cada 
 
 ## 7.6. Captura final de Trello
 
+
+La captura final debe guardarse como `26-trello-final.png` en `img/sprint-2/`. El índice y el espacio reservado están en [08-evidencias-capturas.md](08-evidencias-capturas.md), apartado 8.8.
+
+
 Añadir una captura real del tablero cuando las tarjetas estén actualizadas. La captura debe mostrar las listas y el estado de las tareas del Sprint 2.
 
 **Enlace:** [Abrir el tablero de Trello](https://trello.com/b/PPo2BEAZ/proyecto-intermodular-tecnoval-assistencia-it-juan-carlos-isaac-beltran).
