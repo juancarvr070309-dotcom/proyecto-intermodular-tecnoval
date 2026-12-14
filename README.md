@@ -38,8 +38,11 @@ El objetivo es definir la empresa, su organización y los recursos humanos y tec
 5. [Servicio DHCP](docs/sprint-2/05-dhcp.md)
 6. [Pruebas de conectividad](docs/sprint-2/06-proves-connectivitat.md)
 7. [Seguimiento e incidencias](docs/sprint-2/07-seguiment-incidencies.md)
+8. [Índice de capturas y evidencias](docs/sprint-2/08-evidencias-capturas.md)
 
-Diagrama del laboratorio: [topología Sprint 2](img/sprint-2/topologia-sprint-2.svg).
+**Diagrama del laboratorio:** [topología Sprint 2](img/sprint-2/topologia-sprint-2.svg).
+
+**Carpeta de capturas:** [img/sprint-2/](img/sprint-2/).
 
 ## Estructura del repositorio
 
@@ -47,21 +50,31 @@ Diagrama del laboratorio: [topología Sprint 2](img/sprint-2/topologia-sprint-2.
 proyecto-intermodular-tecnoval/
 ├── README.md
 ├── docs/
-│   └── sprint-1/
-│       ├── 01-empresa.md
-│       ├── 02-organitzacio.md
-│       ├── 03-recursos-tic.md
-│       ├── 04-maquinari-programari.md
-│       ├── 05-ods.md
-│       ├── bloc-2/
-│           ├── 01-necessitats.md
-│           ├── 02-alternatives-viabilitat.md
-│           ├── 03-disseny-xarxa.md
-│           ├── 04-adrecament-ip.md
-│           ├── 05-recursos.md
-│           ├── 06-pressupost.md
-│           └── 07-planificacio.md
+│   ├── sprint-1/
+│   │   ├── documentos del Sprint 1
+│   │   └── bloc-2/
+│   │       └── documentos del Bloque 2
+│   └── sprint-2/
+│       ├── 01-pla-intervencio.md
+│       ├── 02-maquines-virtuals.md
+│       ├── 03-configuracio-xarxa.md
+│       ├── 04-servidor-comunicacions.md
+│       ├── 05-dhcp.md
+│       ├── 06-proves-connectivitat.md
+│       ├── 07-seguiment-incidencies.md
+│       └── 08-evidencias-capturas.md
 └── img/
     ├── README.md
-    └── red-tecnoval.svg
+    ├── red-tecnoval.svg
+    └── sprint-2/
+        ├── README.md
+        ├── capturas de VirtualBox
+        ├── capturas de TV-COMMS
+        ├── capturas de TV-SRVINT
+        ├── capturas de TV-CLIENT-WIN
+        ├── capturas de TV-CLIENT-LINUX
+        ├── capturas de TV-DMZ
+        └── capturas de pruebas y Trello
 ```
+
+Las capturas se incorporarán conforme se realicen las pruebas. El índice de evidencias indica el nombre exacto de cada archivo y qué debe mostrar.
