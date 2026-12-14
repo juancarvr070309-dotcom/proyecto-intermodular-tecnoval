@@ -79,6 +79,9 @@ Deben aparecer las concesiones de los dos clientes con su IP y MAC. Si el archiv
 
 ## 5.6. Evidencias
 
+
+La lista completa de capturas de configuración DHCP, estado del servicio, concesiones y configuración de los dos clientes está en [08-evidencias-capturas.md](08-evidencias-capturas.md), apartados 8.2, 8.4 y 8.5. Guardar las capturas reales en `img/sprint-2/` e insertarlas aquí cuando se realicen.
+
 Guardar capturas reales:
 - `11-dhcp-config.png`: archivo de configuración sin datos sensibles.
 - `12-dhcp-status.png`: estado del servicio.
