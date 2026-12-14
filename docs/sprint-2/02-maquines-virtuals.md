@@ -48,6 +48,10 @@ hostnamectl
 
 ## 2.5. Evidencias que se deben añadir
 
+
+La lista completa, con nombres de archivo y espacios específicos para cada captura, está centralizada en [08-evidencias-capturas.md](08-evidencias-capturas.md), apartados 8.1 a 8.6. Las capturas reales de instalación e inicio de sesión de las cinco máquinas deben guardarse en `img/sprint-2/` e insertarse aquí cuando estén disponibles.
+
+
 Guardar las capturas reales en `img/sprint-2/` con nombres claros:
 
 | Captura | Qué debe mostrar |
