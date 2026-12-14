@@ -81,6 +81,9 @@ Después de reiniciar TV-COMMS, repetir las comprobaciones de interfaces, rutas 
 
 ## 4.7. Evidencias necesarias
 
+
+La lista completa de capturas de interfaces, rutas, reenvío IPv4 y pasarela exterior está en [08-evidencias-capturas.md](08-evidencias-capturas.md), apartados 8.2 y 8.7. Guardar las capturas reales en `img/sprint-2/` e insertarlas aquí cuando se realicen. No se afirmará que el enrutamiento está operativo hasta que las pruebas den el resultado esperado.
+
 Guardar capturas reales en `img/sprint-2/`:
 - `07-comms-interficies.png`: `ip -br address`.
 - `08-comms-rutes.png`: `ip route`.
