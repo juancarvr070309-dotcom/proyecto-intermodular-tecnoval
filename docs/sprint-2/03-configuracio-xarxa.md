@@ -77,4 +77,7 @@ El diagrama muestra las conexiones virtuales y las IP previstas. Hay que actuali
 
 ## 3.7. Evidencias
 
+
+La lista de capturas de adaptadores, direccionamiento y nombres de equipo está en [08-evidencias-capturas.md](08-evidencias-capturas.md), apartados 8.1 a 8.6. Guardar las imágenes reales en `img/sprint-2/` e insertarlas en este documento cuando se realicen. No incluir contraseñas, claves ni datos personales.
+
 Guardar en `img/sprint-2/` capturas de la configuración de adaptadores de VirtualBox y de los comandos anteriores. Identificar cada captura con el nombre de la máquina. No se deben incluir contraseñas, claves ni datos personales.
