@@ -61,6 +61,9 @@ Las pruebas LAN-DMZ solo demuestran el enrutamiento. No demuestran un aislamient
 
 ## 6.5. Evidencias
 
+
+La lista de capturas para cada prueba, con sus nombres de archivo, está en [08-evidencias-capturas.md](08-evidencias-capturas.md), apartado 8.7. Insertar las capturas reales en este documento junto a la fila correspondiente de la tabla de pruebas y enlazarlas desde la columna Evidencia.
+
 Las capturas deben guardarse en `img/sprint-2/`, con el número de prueba y el nombre del equipo. Cada captura debe mostrar el comando ejecutado y el resultado. Evitar que aparezcan contraseñas, claves o información personal.
 
 ## 6.6. Conclusión de las pruebas
